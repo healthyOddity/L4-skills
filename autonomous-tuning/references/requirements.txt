@@ -1,0 +1,35 @@
+# Autonomous tuning skill-set Python dependencies.
+#
+# Purpose:
+# - Help a fresh AI agent identify the environment needed by the train_file skills.
+# - Do not install automatically. Ask the user before running any install command.
+#
+# Python:
+# - Use Python >= 3.10. The code uses PEP 585/604 type syntax such as dict[str, Any]
+#   and str | Path.
+#
+# Notes:
+# - Keep versions unpinned unless a specific project compatibility issue is known.
+# - PyTorch installation may depend on CPU/CUDA environment; choose the appropriate
+#   torch wheel only after confirming the target machine.
+
+torch
+numpy
+pandas
+matplotlib
+pyyaml
+pytest
+scipy
+scikit-learn
+
+# Optional / workflow-specific dependencies:
+#
+# Required only for Apollo Cyber Record extraction in data_process/extract_topic_truck_trq.py.
+# This may be provided by the Apollo/Cyber environment rather than public PyPI.
+# cyber_record
+#
+# Required only for RL demo or RL environment paths in differentiable-control.
+# gymnasium
+#
+# Optional progress bars for large preprocessing jobs.
+# tqdm
